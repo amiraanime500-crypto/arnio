@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.19.1](https://github.com/im-anishraj/arnio/compare/v1.19.0...v1.19.1) (2026-05-28)
+
+
+### Bug Fixes
+
+* **io:** validate parquet compression argument type ([f6249bc](https://github.com/im-anishraj/arnio/commit/f6249bc6c2bad18128182adea32ae6d1830bb0e5))
+* **pipeline:** protect Python-backed built-in steps ([adf372f](https://github.com/im-anishraj/arnio/commit/adf372f3696a69546bad204923c33a2b31aefb79))
+* **schema:** preserve severity for unknown semantic issues ([9b1ef0f](https://github.com/im-anishraj/arnio/commit/9b1ef0f37baab5088f486b0d8d7a12549d1151c5))
+* validate ArFrame astype dtype arguments ([24c7e20](https://github.com/im-anishraj/arnio/commit/24c7e20bb632b4291d5491f7c461ed19cfc2e7b2))
+* validate quality report dataclass invariants ([1d9ab8a](https://github.com/im-anishraj/arnio/commit/1d9ab8a594c51fdcdb96a05a360fce1c54103bdd))
+* validate writer output path before suffix checks ([50feb05](https://github.com/im-anishraj/arnio/commit/50feb05ef94fdf26181bbad2197329ba7df5afeb))
+
 ## [1.19.0](https://github.com/im-anishraj/arnio/compare/v1.18.0...v1.19.0) (2026-05-29)
 
 
